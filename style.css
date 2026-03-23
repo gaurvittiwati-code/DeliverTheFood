@@ -1,0 +1,234 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    
+}
+.logo{
+    color: rgb(255, 153, 0);
+    position: relative;
+    top: 3vh;
+}
+
+.nav{
+    padding: 1rem;
+}
+
+.nav nav ul{
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    position: relative;
+    left: 40%;
+    bottom: 5vh;
+}
+
+.nav a{
+    color: black;
+    text-decoration: none;
+}
+
+.nav a:hover{
+    color: #ddd;
+}
+#home{
+    margin-top: 2%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+   
+}   
+#home h1{
+    font-size: 8rem;
+    color: rgb(255, 153, 0);
+}
+#home h2{
+    font-size: 6rem;
+}
+#home p{
+
+    font-size: 1.5rem;
+    margin-top: 1rem;
+}   
+#home a{
+    margin-top: 2%;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 20px;
+    width: 500px;
+   padding: 3% 2rem;
+   font-size: 1.1rem;
+   background-color: rgb(255, 153, 0);
+}  
+#home a:hover{
+    background-color: blue;
+    transform: scale(1.1);
+    transition: transform 0.2s ease ;
+} 
+#home img{
+    position: absolute;
+    right: 5%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+}
+#menu{
+    padding: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    width: 100%;
+    justify-content: center;
+}
+
+#menu img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.2s ease;
+}
+
+#menu img:hover{
+    transform: scale(1.05);
+}
+
+#menu a {
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 20px;
+    width: 150px;
+   padding: 6% 2rem;
+   font-size: 1.1rem;
+   background-color: rgb(255, 153, 0);
+
+}
+
+#menu a:hover{
+    background-color: #e08800;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#menu h1{
+     position: relative;
+     left: 5%;
+
+    font-size: 8rem;
+    color: rgb(255, 153, 0);
+    margin-bottom: 2rem;
+}
+
+#menu h4{
+    font-size: 1.8rem;
+    color: rgb(255, 153, 0);
+    margin: 0.8rem 0;
+    font-weight: bold;
+}
+
+
+#menu input {
+    display: block;
+    width: 300px;
+    padding: 10px;
+    margin: 10px 0;
+    border: 2px solid rgb(255, 153, 0);
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+#menu button {
+    display: block;
+    padding: 12px 24px;
+    background-color: rgb(255, 153, 0);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 10px 0;
+}
+
+#menu button:hover {
+    background-color: #e08800;
+}
+#services{
+    padding: 1rem;
+    text-align: center;
+}
+#services h1{
+    font-size: 4rem;
+    color: rgb(255, 153, 0);
+    margin-bottom: 1rem;
+}  
+#services h2{
+    font-size: 3rem;
+    color: rgb(255, 153, 0);
+    margin-top: 2rem;
+} 
+#services p{
+    font-size: 1.5rem;
+    margin-top: 1rem;
+}
+#services a{
+    padding: 0.5rem 1rem;
+    width: 100px;
+    display: inline-block;
+    background-color: rgb(255, 153, 0);
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 2%;
+}
+#services a:hover{
+    background-color: blue;
+    transform: scale(1.1);
+    transition: transform 0.2s ease ;
+}
+#services img{
+    width: 50%;
+    height: auto;
+    margin-top: 2rem;
+    border-radius: 10px;
+}
+#subscribe{
+    padding: 1rem;
+    text-align: center;
+}
+#form input{
+    margin-top: 2%;
+    padding: 2%;
+}
+#form a{
+    color: white;
+    padding: 1%;
+    width: 200px;
+        border-radius: 10%;
+     background-color: rgb(255, 153, 0);
+              text-decoration: none;
+ 
+      }
+        #form a:hover{
+    background-color: blue;
+    transform: scale(1.1);
+    transition: transform 0.2s ease ;   
+        }
+        #contact{
+            border-radius: 3%;
+            background-color: rgba(18, 189, 208, 0.468);
+            color: blueviolet;
+            padding: 5%;
+            font-size: large;
+            margin-top: 2%
+        }
+        #contact h1{
+            margin-bottom: 2%;
+          
+        }
